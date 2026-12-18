@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>JK Creatives | Studio Workspace</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+  <!-- =====================================
+       SIDEBAR
+  ====================================== -->
+
+  <aside class="sidebar" id="sidebar">
+
+   <!-- BRAND HEADER -->
+<div class="sidebar-brand-header">
+
+  <a class="brand" href="index.html">
+    <span class="brand-mark">JK</span>
+
+    <span class="brand-copy">
+      <strong>JK CREATIVES</strong>
+      <small>THE CREATIVE STUDIO</small>
+    </span>
+  </a>
+
+  <button class="sidebar-toggle" id="sidebarToggle"
+          type="button" aria-label="Collapse sidebar"
+          title="Collapse sidebar">
+    <i class="bi bi-layout-sidebar-inset"></i>
+  </button>
+
+</div>
+    <div class="sidebar-divider"></div>
+
+    <div class="nav-label">THE STUDIO</div>
+
+    <nav class="nav flex-column gap-1">
+
+      <a class="side-link active" href="#dashboard" data-page="dashboard">
+        <i class="bi bi-grid-1x2"></i>
+        <span>Studio Overview</span>
+      </a>
+
+      <a class="side-link" href="#customers" data-page="customers">
+        <i class="bi bi-people"></i>
+        <span>The People</span>
+      </a>
+
+      <a class="side-link" href="#bookings" data-page="bookings">
+        <i class="bi bi-calendar2-check"></i>
+        <span>Sessions</span>
+      </a>
+
+      <a class="side-link" href="#projects" data-page="projects">
+        <i class="bi bi-camera-reels"></i>
+        <span>Creative Works</span>
+      </a>
+
+      <a class="side-link" href="#orders" data-page="orders">
+        <i class="bi bi-bag"></i>
+        <span>Production Desk</span>
+      </a>
+
+      <a class="side-link" href="#payments" data-page="payments">
+        <i class="bi bi-wallet2"></i>
+        <span>Finance</span>
+      </a>
+
+    </nav>
+
+    <div class="sidebar-section">
+      <div class="nav-label">PREFERENCES</div>
+
+      <nav class="nav flex-column gap-1">
+        <a class="side-link" href="#settings" data-page="settings">
+          <i class="bi bi-sliders"></i>
+          <span>Studio Setup</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="sidebar-footer">
+      <span class="status-indicator"></span>
+      <span>Studio workspace</span>
+      <span class="sidebar-version">01.0</span>
+    </div>
+
+  </aside>
+
+
+  <!-- =====================================
+       MAIN APPLICATION
+  ====================================== -->
+
+  <main class="main-content">
+
+    <!-- TOP BAR -->
+
+    <header class="topbar">
+
+      <div class="topbar-left">
+
+        <button class="menu-toggle" id="menuToggle" type="button">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <div class="breadcrumb-text">
+          THE STUDIO <span>/</span>
+          <strong id="breadcrumbPage">Studio Overview</strong>
+        </div>
+
+      </div>
+
+      <div class="topbar-right">
+
+        <div class="today-display">
+          <i class="bi bi-calendar3"></i>
+          <span id="todayLabel">Studio Journal</span>
+        </div>
+
+        <button class="icon-button" type="button" aria-label="Notifications">
+          <i class="bi bi-bell"></i>
+        </button>
+
+        <div class="profile-avatar">JK</div>
+
+      </div>
+
+    </header>
+
+
+    <!-- =====================================
+         DASHBOARD PAGE
+    ====================================== -->
+
+    <section class="page-content" id="dashboardPage">
+
+      <!-- EDITORIAL INTRO -->
+
+      <section class="dashboard-intro">
+
+        <div class="intro-copy">
+
+          <div class="eyebrow">
+            THE STUDIO / DAILY BRIEF
+          </div>
+
+          <h1>
+            Good work.<br>
+            <span>Beautifully made.</span>
+          </h1>
+
+          <p>
+            A clear view of what's being made, booked and delivered.
+            Everything happening across the studio, in one place.
+          </p>
+
+        </div>
+
+        <div class="intro-decoration">
+
+          <div class="decoration-circle"></div>
+          <div class="decoration-number">01</div>
+          <div class="decoration-caption">CREATE WITH INTENTION.</div>
+
+        </div>
+
+      </section>
+
+
+      <!-- DASHBOARD METRICS -->
+
+      <section class="metrics-section">
+
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">AT A GLANCE</div>
+            <h2>The studio, in numbers.</h2>
+          </div>
+
+          <span class="section-note">CURRENT OVERVIEW</span>
+        </div>
+
+
+        <div class="metrics-grid">
+
+          <!-- BOOKINGS -->
+
+          <article class="metric-card">
+
+            <div class="metric-top">
+              <span class="metric-label">SESSIONS</span>
+              <i class="bi bi-calendar2-check"></i>
+            </div>
+
+            <div class="metric-value" id="bookingCount">0</div>
+
+            <div class="metric-description">
+              Sessions on the calendar
+            </div>
+
+            <div class="metric-footer">
+              <span>01 / BOOKINGS</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </div>
+
+          </article>
+
+
+          <!-- PROJECTS -->
+
+          <article class="metric-card">
+
+            <div class="metric-top">
+              <span class="metric-label">CREATIVE WORKS</span>
+              <i class="bi bi-camera-reels"></i>
+            </div>
+
+            <div class="metric-value" id="projectCount">0</div>
+
+            <div class="metric-description">
+              Projects on the edit desk
+            </div>
+
+            <div class="metric-footer">
+              <span>02 / PROJECTS</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </div>
+
+          </article>
+
+
+          <!-- ORDERS -->
+
+          <article class="metric-card">
+
+            <div class="metric-top">
+              <span class="metric-label">PRODUCTION</span>
+              <i class="bi bi-box-seam"></i>
+            </div>
+
+            <div class="metric-value" id="orderCount">0</div>
+
+            <div class="metric-description">
+              Orders in production
+            </div>
+
+            <div class="metric-footer">
+              <span>03 / ORDERS</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </div>
+
+          </article>
+
+
+          <!-- CUSTOMERS -->
+
+          <article class="metric-card">
+
+            <div class="metric-top">
+              <span class="metric-label">THE PEOPLE</span>
+              <i class="bi bi-people"></i>
+            </div>
+
+            <div class="metric-value" id="customerCount">0</div>
+
+            <div class="metric-description">
+              People in our network
+            </div>
+
+            <div class="metric-footer">
+              <span>04 / CUSTOMERS</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </div>
+
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================
+           DASHBOARD LOWER SECTION
+      ====================================== -->
+
+      <section class="dashboard-lower">
+
+        <!-- ACTIVITY JOURNAL -->
+
+        <div class="activity-panel panel-card">
+
+          <div class="panel-heading">
+
+            <div>
+              <div class="eyebrow">WHAT'S HAPPENING</div>
+              <h2>Studio Journal</h2>
+              <p>The latest movement across the studio.</p>
+            </div>
+
+            <button class="text-action" type="button">
+              View all <i class="bi bi-arrow-up-right"></i>
+            </button>
+
+          </div>
+
+
+          <div class="activity-list" id="activityList">
+
+            <div class="empty-state">
+
+              <div class="empty-icon">
+                <i class="bi bi-journal-richtext"></i>
+              </div>
+
+              <h3>A fresh page.</h3>
+
+              <p>
+                Your next session, project or print order
+                will find its place here.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- QUICK ACTIONS -->
+
+        <div class="quick-actions-panel panel-card">
+
+          <div class="panel-heading">
+
+            <div>
+              <div class="eyebrow">MAKE SOMETHING</div>
+              <h2>Start creating.</h2>
+              <p>Put the next idea into motion.</p>
+            </div>
+
+            <span class="handwritten">Let's go!</span>
+
+          </div>
+
+
+          <div class="quick-action-list">
+
+            <button class="quick-action" type="button" data-open="customer">
+
+              <span class="quick-action-icon">
+                <i class="bi bi-person-plus"></i>
+              </span>
+
+              <span>
+                <strong>Add a person</strong>
+                <small>Bring someone into the studio.</small>
+              </span>
+
+              <i class="bi bi-arrow-up-right action-arrow"></i>
+
+            </button>
+
+
+            <button class="quick-action" type="button" data-open="booking">
+
+              <span class="quick-action-icon">
+                <i class="bi bi-calendar-plus"></i>
+              </span>
+
+              <span>
+                <strong>Book a session</strong>
+                <small>Schedule a photography session.</small>
+              </span>
+
+              <i class="bi bi-arrow-up-right action-arrow"></i>
+
+            </button>
+
+
+            <button class="quick-action" type="button" data-open="project">
+
+              <span class="quick-action-icon">
+                <i class="bi bi-camera"></i>
+              </span>
+
+              <span>
+                <strong>Start a creative work</strong>
+                <small>Open a new creative project.</small>
+              </span>
+
+              <i class="bi bi-arrow-up-right action-arrow"></i>
+
+            </button>
+
+
+            <button class="quick-action" type="button" data-open="order">
+
+              <span class="quick-action-icon">
+                <i class="bi bi-printer"></i>
+              </span>
+
+              <span>
+                <strong>Start a production order</strong>
+                <small>Record a new printing order.</small>
+              </span>
+
+              <i class="bi bi-arrow-up-right action-arrow"></i>
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================
+           STUDIO INFORMATION
+      ====================================== -->
+
+      <section class="studio-info-panel">
+
+        <div class="studio-info-copy">
+
+          <div class="eyebrow">WHERE THE MAGIC HAPPENS</div>
+
+          <h2>Find the studio.</h2>
+
+          <p>
+            Photography, film, design and print.
+            All under one roof.
+          </p>
+
+          <div class="studio-location">
+            <i class="bi bi-geo-alt"></i>
+            Gateway Mall, Syokimau
+          </div>
+
+        </div>
+
+        <div class="studio-info-mark">
+          JK<span>.</span>
+        </div>
+
+      </section>
+
+
+      <!-- FOOTER -->
+
+      <footer class="app-footer">
+
+        <span>JK CREATIVES © 2026</span>
+
+        <span>MADE WITH INTENTION.</span>
+
+        <span>STUDIO WORKSPACE / 01.0</span>
+
+      </footer>
+
+    </section>
+
+
+    <!-- =====================================
+         OTHER APPLICATION PAGES
+    ====================================== -->
+
+    <section class="page-content d-none" id="placeholderPage">
+
+      <div class="placeholder-header">
+
+        <div class="eyebrow">THE STUDIO / WORKSPACE</div>
+
+        <h1 id="placeholderTitle">The People</h1>
+
+        <p id="placeholderDescription">
+          Manage your studio records and operations.
+        </p>
+
+      </div>
+
+      <div class="panel-card placeholder-card">
+
+        <div class="empty-icon">
+          <i class="bi bi-stars"></i>
+        </div>
+
+        <h2>A new chapter.</h2>
+
+        <p>
+          This workspace is ready to take shape.
+          We'll build out this section next.
+        </p>
+
+        <button class="btn btn-dark" id="backDashboard" type="button">
+          <i class="bi bi-arrow-left"></i>
+          Back to overview
+        </button>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+</div>
+
+
+<!-- =====================================
+     QUICK ADD MODAL
+====================================== -->
+
+<div class="modal fade" id="quickAddModal" tabindex="-1" aria-hidden="true">
+
+  <div class="modal-dialog modal-dialog-centered">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+
+        <div>
+          <div class="eyebrow">THE STUDIO</div>
+          <h2 class="modal-title">Start something.</h2>
+        </div>
+
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <p>What would you like to create?</p>
+
+        <div class="modal-action-grid">
+
+          <button class="modal-action" type="button" data-modal-open="customer">
+            <i class="bi bi-person-plus"></i>
+            <span>Add a person</span>
+          </button>
+
+          <button class="modal-action" type="button" data-modal-open="booking">
+            <i class="bi bi-calendar-plus"></i>
+            <span>Book a session</span>
+          </button>
+
+          <button class="modal-action" type="button" data-modal-open="project">
+            <i class="bi bi-camera"></i>
+            <span>Creative work</span>
+          </button>
+
+          <button class="modal-action" type="button" data-modal-open="order">
+            <i class="bi bi-printer"></i>
+            <span>Production order</span>
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- =====================================
+     JAVASCRIPT
+====================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
